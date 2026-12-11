@@ -1,0 +1,13 @@
+﻿.floatLeft{ float: left;}
+.clearLeft{ clear: left;}
+        
+.marginL{margin-left: 5px;}
+.marginR{margin-right: 5px;}
+.marginT{margin-top: 3px;}
+.marginT2{margin-top: 7px;}
+
+#tblMain td {padding-left: 4px; padding-bottom:2px; padding-top:2px}
+#tblMain {border-spacing: 0px; border-collapse: collapse;}
+
+.forDbs{padding-left: 3px !important;}
+
